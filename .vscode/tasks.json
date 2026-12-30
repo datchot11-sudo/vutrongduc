@@ -1,0 +1,6 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Cài thư viện", "type": "npm", "script": "install", "problemMatcher": [] }
+  ]
+}
